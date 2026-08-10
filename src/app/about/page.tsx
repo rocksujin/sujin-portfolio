@@ -16,7 +16,7 @@ const experience: {
     company: "Asurion Korea",
     role: "UI/UX Engineer",
     descKo:
-      "미국 기업이지만 입사 이후 한국 지사가 상당 부분 독립적으로 운영되면서, 해외 직원들과의 협업 빈도는 많지 않았습니다. UX팀 소속이지만 실제로는 배포와 검증 단계에서 프론트엔드 팀과 더 긴밀하게 협업하는 포지션이었어요. 요청사항은 비즈니스팀과 PO, 시각적인 부분은 디자이너, 소스와 배포는 개발자, 검증은 QA팀과 소통하며 다양한 플랫폼을 만들고 개선했습니다.",
+      "미국 기업이지만 입사 이후 한국 지사가 상당 부분 독립적으로 운영되면서, 해외 직원들과의 협업 빈도는 많지 않았습니다. UX팀 소속이지만 실제로는 배포와 검증 단계에서 프론트엔드 팀과 더 긴밀하게 협업하는 포지션이었습니다. 요청사항은 비즈니스팀과 PO, 시각적인 부분은 디자이너, 소스와 배포는 개발자, 검증은 QA팀과 소통하며 다양한 플랫폼을 만들고 개선했습니다.",
     descEn:
       "Although Asurion is a US-based company, the Korea office operated fairly independently after I joined, so direct collaboration with overseas teams was limited. While I was on the UX team, I worked most closely with the frontend team during deployment and QA. I coordinated with business stakeholders and POs on requirements, designers on visual direction, developers on implementation and release, and QA on validation — building and improving multiple platforms through that process.",
   },
