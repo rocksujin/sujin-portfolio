@@ -9,17 +9,24 @@
     margin-bottom: 5rem;
   }
   
+  .labelRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+  }
+
   .label {
     font-family: var(--font-mono);
     font-size: 0.7rem;
     letter-spacing: 0.15em;
     text-transform: uppercase;
     color: var(--accent);
-    margin-bottom: 1rem;
+    margin-bottom: 0;
     display: flex;
     align-items: center;
     gap: 0.75rem;
-  
+
     &::before {
       content: '';
       display: block;
@@ -27,6 +34,39 @@
       height: 1px;
       background: var(--accent);
     }
+  }
+
+  .langToggle {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: var(--gray-400);
+    background: transparent;
+    border: 1px solid rgba(10, 22, 40, 0.12);
+    border-radius: 999px;
+    padding: 0.35rem 0.85rem;
+    cursor: pointer;
+    transition: border-color 0.2s;
+
+    &:hover {
+      border-color: var(--accent);
+    }
+
+    span {
+      transition: color 0.2s;
+    }
+  }
+
+  .langActive {
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  .langDivider {
+    color: var(--gray-400);
   }
   
   .title {
