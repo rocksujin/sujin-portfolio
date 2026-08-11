@@ -29,7 +29,9 @@ export default async function CaseStudy({
           </div>
           <div className={styles.metaItem}>
             <span className={styles.metaLabel}>Role</span>
-            <span className={styles.metaValue}>UX Engineer</span>
+            <span className={styles.metaValue}>
+              {project.role || "UX Engineer"}
+            </span>
           </div>
         </div>
         <div className={styles.stack}>
@@ -81,6 +83,9 @@ export default async function CaseStudy({
         ) : (
           <span className={styles.thumbnailPlaceholder}>{project.slug}</span>
         )}
+        {project.isMockImage && (
+          <span className={styles.mockBadge}>Mock Image</span>
+        )}
       </div>
 
       <div className={styles.section}>
@@ -102,17 +107,34 @@ export default async function CaseStudy({
       <div className={styles.section}>
         <p className={styles.sectionLabel}>03 — Approach</p>
         <h2 className={styles.sectionTitle}>What I Did</h2>
-        <ul className={styles.highlights}>
-          {project.highlights.length > 0 ? (
-            project.highlights.map((h, i) => (
+        {project.highlights.length === 0 ? (
+          <ul className={styles.highlights}>
+            <li className={styles.highlight}>Coming soon.</li>
+          </ul>
+        ) : typeof project.highlights[0] === "string" ? (
+          <ul className={styles.highlights}>
+            {(project.highlights as string[]).map((h, i) => (
               <li key={i} className={styles.highlight}>
                 {h}
               </li>
-            ))
-          ) : (
-            <li className={styles.highlight}>Coming soon.</li>
-          )}
-        </ul>
+            ))}
+          </ul>
+        ) : (
+          (project.highlights as { label: string; items: string[] }[]).map(
+            (group) => (
+              <div key={group.label} className={styles.highlightGroup}>
+                <h3 className={styles.highlightGroupLabel}>{group.label}</h3>
+                <ul className={styles.highlights}>
+                  {group.items.map((item, i) => (
+                    <li key={i} className={styles.highlight}>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )
+          )
+        )}
       </div>
 
       <div className={styles.section}>

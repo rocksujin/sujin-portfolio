@@ -20,6 +20,9 @@ export default function ProjectCard({ project }: { project: Project }) {
             {project.slug}
           </span>
         )}
+        {project.isMockImage && (
+          <span className={styles.mockBadge}>Mock Image</span>
+        )}
       </div>
       <div className={styles.body}>
         <p className={styles.company}>{project.company}</p>

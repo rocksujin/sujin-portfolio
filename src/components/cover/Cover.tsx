@@ -27,7 +27,7 @@ export default function Cover() {
           <em>Ryu</em>
         </h1>
         <p className={`${styles.coverTitle} ${styles.fadeUp}`}>
-          UX / Frontend Engineer
+          UI/UX & Frontend Engineer
         </p>
         {/* <p className={`${styles.coverDesc} ${styles.fadeUp}`}>
           Bridging <strong>design intent and production reality</strong> — building scalable, accessible digital products that users actually enjoy.

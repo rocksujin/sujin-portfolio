@@ -1,10 +1,10 @@
-import { projects } from '@/data/projects'
-import ProjectCard from '@/components/ui/ProjectCard'
-import styles from './work.module.scss'
+import { projects } from "@/data/projects";
+import ProjectCard from "@/components/ui/ProjectCard";
+import styles from "./work.module.scss";
 
 export default function Work() {
-  const workProjects = projects.filter((p) => p.category === 'work')
-  const personalProjects = projects.filter((p) => p.category === 'personal')
+  const workProjects = projects.filter((p) => p.category === "work");
+  const personalProjects = projects.filter((p) => p.category === "personal");
 
   return (
     <main className={styles.main}>
@@ -19,7 +19,7 @@ export default function Work() {
       </div>
       {personalProjects.length > 0 && (
         <div className={styles.personalSection}>
-          <p className={styles.label}>Personal Project</p>
+          <p className={styles.label}>Solo Project</p>
           <div className={styles.grid}>
             {personalProjects.map((project) => (
               <ProjectCard key={project.slug} project={project} />
@@ -28,5 +28,5 @@ export default function Work() {
         </div>
       )}
     </main>
-  )
+  );
 }
