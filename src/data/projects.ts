@@ -21,7 +21,7 @@ export const projects: Project[] = [
     slug: "crm-platform",
     title: "CRM Platform for Experts",
     company: "Asurion Korea",
-    period: "Jan 2026 - Present",
+    period: "Jan 2026 - Mar 2026",
     thumbnail: "/images/mockup_crm.png",
     isMockImage: true,
     stack: ["TypeScript", "Styled-Components", "SCSS"],
