@@ -24,7 +24,7 @@ export const projects: Project[] = [
     period: "Jan 2026 - Mar 2026",
     thumbnail: "/images/mockup_crm.png",
     isMockImage: true,
-    stack: ["TypeScript", "Styled-Components", "SCSS"],
+    stack: ["React18", "Next.js 16", "TypeScript", "Styled-Components", "SCSS"],
     summary:
       "This project started with a harder task than writing code — convincing the team to strip out MUI entirely and rebuild from scratch. Internal tooling meant no one felt urgency to improve it. I made the case for maintainability and future scalability, and the component system I built is now scoped for expansion into a larger platform ecosystem.",
     problem:
