@@ -47,7 +47,7 @@ export const projects: Project[] = [
     period: "Aug 2022 - Present",
     thumbnail: "/images/mockup_admin.png",
     isMockImage: true,
-    stack: ["TypeScript", "SCSS"],
+    stack: ["React", "TypeScript", "Sass", "Next.js"],
     summary:
       "This project changed a workflow where even a simple announcement required an IT request and a deployment cycle. Built to give business teams direct control over their content — and architected so well from the start that three years later, it ran a completely different service without modification.",
     problem:
@@ -69,7 +69,7 @@ export const projects: Project[] = [
     period: "Feb 2025 - Apr 2025",
     thumbnail: "/images/mockup_ai.png",
     isMockImage: true,
-    stack: ["TypeScript", "SCSS"],
+    stack: ["React19", "TypeScript", "Next.js", "SCSS"],
     summary:
       "Before writing a single line of code, I spent a day on the call center floor. What I saw was 25 open memo windows — agents copying and pasting their way through every shift. That image shaped this project from the start: a standalone AI chat platform, built first to prove the interaction pattern before integrating it anywhere. It's since been folded into the CRM, with other platforms next in line.",
     problem:
@@ -91,7 +91,7 @@ export const projects: Project[] = [
     company: "Asurion Korea",
     period: "Aug 2022 - Present",
     thumbnail: "/images/screen_skt.png",
-    stack: ["React", "Less", "CSS"],
+    stack: ["React16", "JavaScript", "Less", "CSS", "Redux", "Webpack"],
     summary:
       'When I first opened the codebase, I found code ordered without any hierarchy, files scattered without logic, and multiple "common" files with different names doing the same thing — the accumulated result of years of work by 50+ developers before I even joined. This was a live, high-traffic site with real customers and an active team of developers working in parallel, so my focus was on improving the codebase incrementally without ever risking what was already running in production.',
     problem:
@@ -115,7 +115,7 @@ export const projects: Project[] = [
     role: "UI/UX & Frontend Engineer",
     thumbnail: "/images/mockup_legal.png",
     isMockImage: true,
-    stack: ["React", "Vite", "TypeScript", "SCSS", "Claude Code"],
+    stack: ["React19", "Vite6", "TypeScript", "SCSS", "Claude Code"],
     summary:
       "After learning that the Legal team was losing track of contract review requests managed through email and verbal communication, I designed and built an internal platform from scratch to standardize the entire process — from submission to review to history management — in one place. I owned the project end-to-end: UX design, frontend development, infrastructure, and database setup.",
     problem:
@@ -155,7 +155,7 @@ export const projects: Project[] = [
     company: "Personal Project",
     period: "2026",
     thumbnail: "/images/screen_kayai.png",
-    stack: ["Next.js", "TypeScript", "SCSS", "Claude Code"],
+    stack: ["React19", "TypeScript", "SCSS", "Vite8", "Claude Code"],
     summary:
       "A self-initiated tool built to put my own accessibility claims to the test. Enter any public URL or paste a component snippet, and it analyzes the code against WCAG and KWCAG standards — then overlays the focus flow directly on the page so you can see, not just read, how a screen reader or keyboard user would move through it.",
     problem:
