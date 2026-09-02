@@ -4,10 +4,11 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Project } from "@/data/projects";
+import { useLang } from "@/context/LangContext";
 import styles from "./page.module.scss";
 
 export default function CaseStudyContent({ project }: { project: Project }) {
-  const [lang, setLang] = useState<"en" | "ko">("en");
+  const { lang, setLang } = useLang();
   const [lightboxLabel, setLightboxLabel] = useState<string | null>(null);
   const [lightboxIndex, setLightboxIndex] = useState(0);
 
@@ -74,7 +75,7 @@ export default function CaseStudyContent({ project }: { project: Project }) {
         <button
           type="button"
           className={styles.langToggle}
-          onClick={() => setLang((prev) => (prev === "en" ? "ko" : "en"))}
+          onClick={() => setLang(lang === "en" ? "ko" : "en")}
           aria-label="Toggle language"
         >
           <span className={lang === "ko" ? styles.langActive : ""}>KO</span>

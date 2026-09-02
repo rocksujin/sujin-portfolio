@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { ReactNode } from "react";
+import { useLang } from "@/context/LangContext";
 import styles from "./about.module.scss";
 
 const experience: {
@@ -85,7 +86,7 @@ const skills = [
 ];
 
 export default function About() {
-  const [lang, setLang] = useState<"en" | "ko">("en");
+  const { lang, setLang } = useLang();
 
   return (
     <main className={styles.main}>
@@ -95,7 +96,7 @@ export default function About() {
           <button
             type="button"
             className={styles.langToggle}
-            onClick={() => setLang((prev) => (prev === "en" ? "ko" : "en"))}
+            onClick={() => setLang(lang === "en" ? "ko" : "en")}
             aria-label="Toggle language"
           >
             <span className={lang === "ko" ? styles.langActive : ""}>KO</span>
