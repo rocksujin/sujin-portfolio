@@ -25,10 +25,11 @@
   width: 100%;
   display: flex;
   justify-content: flex-end;
+  margin-bottom: 3rem;
 }
 
 .header {
-  margin-bottom: 4rem;
+  margin-bottom: 3rem;
   padding-bottom: 3rem;
   border-bottom: 1px solid rgba(10, 22, 40, 0.08);
 }
@@ -74,7 +75,6 @@
   padding: 0.35rem 0.85rem;
   cursor: pointer;
   transition: border-color 0.2s;
-
   &:hover {
     border-color: var(--accent);
   }

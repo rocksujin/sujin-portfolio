@@ -10,7 +10,7 @@ const highlights = [
 
 const stats: { num: ReactNode; label: string }[] = [
   { num: "7+", label: "Years Exp." },
-  { num: <>3&times;</>, label: "Scope, 0 Rework" },
+  { num: "Design", label: "to code" },
   { num: "KR/EN", label: "Bilingual" },
 ];
 
@@ -27,7 +27,7 @@ export default function Cover() {
           <em>Ryu</em>
         </h1>
         <p className={`${styles.coverTitle} ${styles.fadeUp}`}>
-          UI/UX & Frontend Engineer
+          UX/Frontend Engineer
         </p>
         {/* <p className={`${styles.coverDesc} ${styles.fadeUp}`}>
           Bridging <strong>design intent and production reality</strong> — building scalable, accessible digital products that users actually enjoy.

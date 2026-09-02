@@ -69,20 +69,19 @@ export default function CaseStudyContent({ project }: { project: Project }) {
             </span>
           ))}
         </div>
-        <div className={styles.bottomRow}>
-          <button
-            type="button"
-            className={styles.langToggle}
-            onClick={() => setLang((prev) => (prev === "en" ? "ko" : "en"))}
-            aria-label="Toggle language"
-          >
-            <span className={lang === "en" ? styles.langActive : ""}>EN</span>
-            <span className={styles.langDivider}>/</span>
-            <span className={lang === "ko" ? styles.langActive : ""}>KO</span>
-          </button>
-        </div>
       </div>
-
+      <div className={styles.bottomRow}>
+        <button
+          type="button"
+          className={styles.langToggle}
+          onClick={() => setLang((prev) => (prev === "en" ? "ko" : "en"))}
+          aria-label="Toggle language"
+        >
+          <span className={lang === "ko" ? styles.langActive : ""}>KO</span>
+          <span className={styles.langDivider}>/</span>
+          <span className={lang === "en" ? styles.langActive : ""}>EN</span>
+        </button>
+      </div>
       {(project.githubUrl || project.liveUrl) && (
         <div className={styles.links}>
           {project.liveUrl && (
