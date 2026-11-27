@@ -13,7 +13,7 @@ const experience: {
   descEn: ReactNode;
 }[] = [
   {
-    period: "Aug 2022 — Present",
+    period: "Aug 2022 — Nov 2026",
     company: "Asurion Korea",
     role: "UI/UX Engineer",
     descKo:

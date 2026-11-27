@@ -38,9 +38,9 @@ export const projects: Project[] = [
     isMockImage: true,
     stack: ["React18", "Next.js 16", "TypeScript", "Styled-Components", "SCSS"],
     summary:
-      "This project started with a harder task than writing code — convincing the team to strip out MUI, which had been adopted hastily early on, and rebuild from scratch. Internal tooling meant no one felt urgency to improve it, so I made the case on maintainability and future scalability. The component system I built is now scoped for expansion into a larger platform ecosystem.",
+      "This project started with a harder task than writing code — convincing the team to strip out MUI, which had been adopted hastily early on, and rebuild from scratch. Internal tooling meant no one felt urgency to improve it, so I made the case on maintainability and future scalability. The component system I built was scoped for expansion into a larger platform ecosystem.",
     summaryKo:
-      "이 프로젝트는 코드를 작성하는 일보다, 초반에 급하게 도입했던 MUI를 걷어내고 처음부터 다시 만들자고 팀을 설득하는 일이 먼저였습니다. 사내 툴이다 보니 아무도 개선 필요성을 느끼지 못하던 상황에서, 유지보수성과 향후 확장성을 근거로 내세웠습니다. 이렇게 구축한 컴포넌트 시스템은 현재 더 큰 플랫폼 생태계로의 확장까지 검토되고 있습니다.",
+      "이 프로젝트는 코드를 작성하는 일보다, 초반에 급하게 도입했던 MUI를 걷어내고 처음부터 다시 만들자고 팀을 설득하는 일이 먼저였습니다. 사내 툴이다 보니 아무도 개선 필요성을 느끼지 못하던 상황에서, 유지보수성과 향후 확장성을 근거로 내세웠습니다. 이렇게 구축한 컴포넌트 시스템은 더 큰 플랫폼 생태계로의 확장까지 검토되었습니다.",
     problem:
       "The team had moved fast with MUI under deadline pressure, and customizing it to match the design specs had become a growing burden. Developers felt no urgency, since it was internal tooling, but designers wanted their specs matched — closing that gap was the first challenge. On top of that, development was running ahead of design before specs were finalized, so I had to independently define the folder structure, layout, and component architecture myself.",
     problemKo:
@@ -67,7 +67,7 @@ export const projects: Project[] = [
     slug: "admin-portal",
     title: "Admin Portal for Operations",
     company: "Asurion Korea",
-    period: "Aug 2022 - Present",
+    period: "Aug 2022 - Oct 2026",
     thumbnail: "/images/mockup_admin.png",
     isMockImage: true,
     stack: ["React", "TypeScript", "Sass", "Next.js"],
@@ -125,7 +125,7 @@ export const projects: Project[] = [
       '응답이 스트리밍되는 동안에는 입력을 막고 "응답 중" 플레이스홀더를 띄워서, 상담원이 지금 시스템이 어떤 상태인지 바로 알 수 있게 했습니다.',
       "react-markdown, remark-gfm, github-markdown-css, DOMPurify를 활용해 마크다운 렌더링을 구현했습니다. 링크 색상을 비롯한 시각 요소를 플랫폼 디자인 테마에 맞게 커스터마이징했습니다.",
       "전용 에러 및 타임아웃 UI 상태를 설계해, 상담원이 혼란 없이 자연스럽게 복구할 수 있도록 했습니다.",
-      "처음부터 특정 플랫폼에 종속되지 않도록 시스템을 설계했습니다. 동일한 인터랙션 모델이 현재 CRM 안에서도 그대로 작동하고 있으며, 추가 플랫폼으로 확장할 수 있는 구조도 마련되어 있습니다.",
+      "처음부터 특정 플랫폼에 종속되지 않도록 시스템을 설계했습니다. 동일한 인터랙션 모델이 CRM 안에서도 그대로 작동하며, 추가 플랫폼으로 확장할 수 있는 구조도 마련되어 있습니다.",
     ],
     result:
       "Shipped in one month as a standalone platform, the interface proved its value quickly enough that it was later folded into the CRM — agents no longer need to leave their primary workspace to access AI assistance, with the same pattern now under consideration for additional platforms. At its core, this was an HCI problem of working with an unpredictable AI, solved through UX that let people read the system's state without ambiguity.",
@@ -137,7 +137,7 @@ export const projects: Project[] = [
     slug: "skt-portal",
     title: "SKT Device Insurance & Protection Portal",
     company: "Asurion Korea",
-    period: "Aug 2022 - Present",
+    period: "Aug 2022 - Oct 2026",
     thumbnail: "/images/screen_skt.png",
     stack: ["React16", "JavaScript", "Less", "CSS", "Redux", "Webpack"],
     summary:
@@ -161,9 +161,9 @@ export const projects: Project[] = [
       "마이페이지 오픈 당시 프론트엔드 팀을 지원하기 위해 투입되어, 다른 개발자 1명과 함께 마이페이지 하위의 4개 메뉴 페이지를 구현했습니다. 마크업과 스타일링, 별도의 히스토리 페이지로 역할을 나눠 출시를 맞췄습니다.",
     ],
     result:
-      "This project gave me a firsthand view of what an unmanaged codebase costs over time. Over four years, I delivered ~20 pages end-to-end, including high-traffic surfaces like the main homepage and My Page, while continuously refactoring legacy code without disrupting a live production environment. I also handled high-risk, consumer-facing changes within this codebase, including a full font replacement and design renewal. I'm still maintaining this codebase today alongside the Admin Portal, handling ongoing CRs as they come in.",
+      "This project gave me a firsthand view of what an unmanaged codebase costs over time. Over four years, I delivered ~20 pages end-to-end, including high-traffic surfaces like the main homepage and My Page, while continuously refactoring legacy code without disrupting a live production environment. I also handled high-risk, consumer-facing changes within this codebase, including a full font replacement and design renewal. I maintained this codebase alongside the Admin Portal, handling ongoing CRs as they came in.",
     resultKo:
-      "이 프로젝트를 통해 관리되지 않은 코드베이스가 시간이 지나며 어떤 대가를 치르는지 직접 체감했습니다. 4년에 걸쳐 메인 홈페이지, 마이페이지 등 트래픽이 많은 화면을 포함해 약 20개 페이지를 처음부터 끝까지 담당했고, 운영 중인 서비스에 지장을 주지 않으면서 레거시 코드를 지속적으로 리팩터링했습니다. 폰트 전체 교체, 디자인 리뉴얼 같은 소비자 대상의 리스크 큰 변경 작업도 이 안에서 처리했고, 지금도 Admin Portal과 함께 이 코드베이스를 유지보수하며 CR을 처리하고 있습니다.",
+      "이 프로젝트를 통해 관리되지 않은 코드베이스가 시간이 지나며 어떤 대가를 치르는지 직접 체감했습니다. 4년에 걸쳐 메인 홈페이지, 마이페이지 등 트래픽이 많은 화면을 포함해 약 20개 페이지를 처음부터 끝까지 담당했고, 운영 중인 서비스에 지장을 주지 않으면서 레거시 코드를 지속적으로 리팩터링했습니다. 폰트 전체 교체, 디자인 리뉴얼 같은 소비자 대상의 리스크 큰 변경 작업도 이 안에서 처리했고, Admin Portal과 함께 이 코드베이스를 유지보수하며 CR을 처리했습니다.",
     category: "work",
     liveUrl: "https://tallcare.co.kr/",
   },
@@ -171,7 +171,7 @@ export const projects: Project[] = [
     slug: "legal-request-hub",
     title: "Legal Request Hub for Asurion Korea",
     company: "Solo Project",
-    period: "Jul 2026 - Present",
+    period: "Jul 2026 - Oct 2026",
     role: "Design & UI/UX & Frontend Engineer",
     thumbnail: "/images/mockup_legal.png",
     isMockImage: true,
@@ -256,12 +256,12 @@ export const projects: Project[] = [
       {
         afterLabel: "UX/UI",
         type: "image",
-        src: "/images/legal-component-1.png",
+        src: "/images/legal-component_1.png",
       },
       {
         afterLabel: "UX/UI",
         type: "image",
-        src: "/images/legal-component-2.png",
+        src: "/images/legal-component_2.png",
       },
       {
         afterLabel: "UX/UI",
