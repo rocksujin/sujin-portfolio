@@ -172,10 +172,10 @@ export const projects: Project[] = [
     title: "Legal Request Hub for Asurion Korea",
     company: "Solo Project",
     period: "Jul 2026 - Oct 2026",
-    role: "Design & UI/UX & Frontend Engineer",
+    role: "Design & UI/UX & Full-stack Engineer",
     thumbnail: "/images/mockup_legal.png",
     isMockImage: true,
-    stack: ["React19", "Vite+Express", "TypeScript", "SCSS", "Claude Code"],
+    stack: ["React19", "Vite+Express", "TypeScript", "SCSS", "AWS S3", "AWS SES", "Claude Code"],
     summary:
       "After learning that the Legal team was losing track of contract review requests managed through email and verbal communication, I designed and built an internal platform from scratch to standardize the entire process — from submission to review to history management — in one place. I owned the project end-to-end: design, UX, frontend development, and database setup.",
     summaryKo:
@@ -195,6 +195,7 @@ export const projects: Project[] = [
           "As the number of components grew, states and variants became easy to lose track of, so I built a separate Component Lab to review each component's states, interactions, accessibility, and API — keeping reusability and quality consistent over time.",
 
           "Implemented a fully responsive layout that accounted for mobile hamburger navigation, 200% browser zoom, and long text line-wrapping.",
+          "In Phase 2, the stakeholders grew to include requesters, the Legal team, approvers (functional heads, financial controllers, and executives), and administrators, so I redesigned the menu structure from the ground up, including role-specific views and an admin view.",
         ],
       },
       {
@@ -204,6 +205,7 @@ export const projects: Project[] = [
           "Split frontend and backend, but shared validation logic and types through a common module — keeping rules like deadline validation and data types in one place that both client and server rely on, eliminating an entire class of bugs caused by client/server validation drifting apart.",
           "Separated environment configuration from code via runtime injection instead of hardcoding, and stored uploaded files in object storage rather than volatile local disk. Containerized the SPA and API together in a single Docker container, so the app stays stable through redeploys and restarts.",
           "Applied client-side routing that preserves list state in the URL — search, filters, and page state all live in the URL, so returning from a detail view restores the exact previous context.",
+          "I split permissions by role and added an admin role so approvers can be managed directly in the database. Even as roles, menus, and data grew, the Phase 1 architecture extended without major changes.",
         ],
       },
       {
@@ -213,6 +215,7 @@ export const projects: Project[] = [
           "Implemented SSO-based authentication and integrated Secret Manager, following internal infrastructure team standards throughout.",
           "Designed the database schema and submitted it as a DDL request to the infrastructure team, defining the full data structure before implementation began.",
           "Designed and implemented a status notification system — admins receive alerts via Microsoft Teams webhooks, and requesters via email through AWS SES, keeping both parties informed without manual follow-up.",
+          "As roles multiplied, I significantly expanded the database schema and defined new notification rules, such as for approvers holding multiple roles and for rejections, wiring them into SES. Every approval action is recorded in logs, keeping a full audit trail.",
         ],
       },
     ],
@@ -226,6 +229,7 @@ export const projects: Project[] = [
           "브라우저·OS마다 동작이 제각각인 <select>·날짜 입력·모달은 그대로 두면 일관성과 접근성을 해친다고 판단해, 테마와 키보드 접근성을 갖춘 커스텀 컴포넌트(Select, DatePicker, ConfirmDialog)로 대체했습니다. 모달에는 포커스 트랩·복귀·배경 스크롤 잠금을 직접 구현했습니다.",
           "컴포넌트가 늘어날수록 상태와 변형을 놓치기 쉽다고 보고, 각 컴포넌트를 상태·인터랙션·접근성·API 관점에서 확인할 수 있는 Component Lab을 별도로 구축해 재사용성과 품질을 지속적으로 관리했습니다.",
           "모바일 햄버거 내비게이션, 200% 확대, 긴 텍스트 줄바꿈까지 고려한 반응형 레이아웃을 구현했습니다.",
+          "Phase 2에서는 이해관계자가 요청자, Legal팀, 승인권자(functional head, financial controller, executives)와 관리자로 늘어나, 역할별 화면과 관리자 뷰를 포함해 메뉴 구성을 처음부터 다시 설계했습니다.",
         ],
       },
       {
@@ -235,6 +239,7 @@ export const projects: Project[] = [
           "프론트엔드와 백엔드를 분리하되, 검증 로직과 타입은 shared 모듈로 공유하도록 설계했습니다. 마감일 검증 같은 규칙과 데이터 타입을 한곳에 두고 클라이언트·서버가 동일하게 사용하게 해, 양쪽 검증이 어긋나 생기는 버그를 원천적으로 차단했습니다.",
           "환경 설정은 하드코딩 대신 런타임 주입 방식으로 분리하고, 업로드 파일은 휘발성 로컬 디스크가 아닌 오브젝트 스토리지에 저장했습니다. SPA와 API를 함께 서빙하는 단일 Docker 컨테이너로 구성해, 배포·재시작에도 안정적으로 동작하도록 설계했습니다.",
           "목록의 상태를 URL에 보존하는 클라이언트 라우팅을 적용했습니다. 검색·필터·페이지 상태를 URL에 담아, 상세 화면에 다녀와도 이전 맥락이 그대로 복원되도록 했습니다.",
+          "권한을 역할별로 나누고, 승인권자를 DB에서 직접 관리할 수 있도록 관리자 역할을 별도로 부여했습니다. 역할이 늘어나 메뉴와 데이터 구성은 커졌지만, Phase 1 구조는 큰 수정 없이 그대로 확장할 수 있었습니다.",
         ],
       },
       {
@@ -244,13 +249,14 @@ export const projects: Project[] = [
           "SSO 기반 인증을 구현하고 Secret Manager를 연동했으며, 전 과정에서 사내 인프라 팀의 표준을 따랐습니다.",
           "데이터베이스 스키마를 설계하고 DDL 요청 형태로 인프라 팀에 제출했으며, 구현을 시작하기 전에 전체 데이터 구조를 먼저 정의했습니다.",
           "상태 알림 시스템을 설계하고 구현했습니다 — 관리자는 Microsoft Teams webhook으로, 의뢰자는 AWS SES를 통한 이메일로 알림을 받아, 별도로 확인하지 않아도 양쪽 모두 진행 상황을 파악할 수 있습니다.",
+          "역할이 늘어나면서 DB 스키마를 대폭 확장했고, 승인권자가 여러 역할을 겸직하는 경우와 반려 시 알림 등 규칙을 새로 정립해 SES에 연동했습니다. 모든 승인 이력은 로그로 남겨 감사 추적이 가능하도록 했습니다.",
         ],
       },
     ],
     result:
-      "The Legal team responded with strong enthusiasm — feedback was overwhelmingly positive. Shortly after launch, the Finance team reached out asking whether their LOA self-check approval process could be integrated into the same platform, which immediately opened Phase 2 discussions. Additional features including a template library and GNE policy management are also on the roadmap for the next phase.",
+      "Response was strongly positive, not just from the Legal team but from other internal users of the platform as well. Right after launch, the Finance team asked whether their approval process could be brought onto the same platform, so I gathered the requirements and shipped it as Phase 2. Interest then spread globally as well: the Japan Legal team took the code to use as a reference when requesting a similar tool from their own IT team, and the US headquarters team kept sending technical questions, which I answered directly.",
     resultKo:
-      "법무팀의 반응은 매우 긍정적이었습니다. 런칭 직후 Finance 팀에서도 LOA self-check 승인 프로세스를 같은 플랫폼에 통합할 수 있냐는 문의가 들어오면서 바로 Phase 2 논의로 이어졌습니다. 템플릿 라이브러리, GNE 정책 관리 등 추가 메뉴도 다음 단계 로드맵에 올라가 있습니다.",
+      "법무팀뿐 아니라 플랫폼을 사용하는 다른 내부 직원들의 반응도 매우 긍정적이었습니다. 런칭 직후 Finance 팀에서 승인 프로세스를 같은 플랫폼에 통합할 수 있냐는 문의가 들어왔고, 요구사항을 파악해 Phase 2로 런칭했습니다. 이후 관심은 글로벌에도 이어졌습니다. 일본 Legal 팀은 자체 IT팀에 유사한 도구 제작을 요청하기 위한 레퍼런스로 코드를 전달받아 갔고, 미국 본사 팀에서는 기술 문의가 계속 들어와 직접 답변했습니다.",
     category: "personal",
     sectionMedia: [
       {
